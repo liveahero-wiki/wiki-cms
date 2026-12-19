@@ -24,6 +24,12 @@
   ],
   "workers_dev": true,
   "preview_urls": false,
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    }
+  },
   "cache": { "enabled": true },
   "triggers": { "crons": ["17 * * * *"] },
   "vars": {
